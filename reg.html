@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="../styles/style.css">
+    <title>Регистрация</title>
+</head>
+<body>
+    <div class="wind">
+        <h2>Регистрация</h2>
+        <form id="regForm">
+        <div class="lablein1">
+            <label for="regLogin">Логин</label>
+            <input id="regLogin" type="text" placeholder="Введите ник">
+        </div>
+
+        <div class="lablein2">
+            <label for="regPassword">Пароль</label>
+            <input id="regPassword" type="password" placeholder="Введите пароль">
+        </div>
+
+        <div class="switch">
+            <input id="saveData" type="checkbox">
+            <label for="saveData">Сохранить данные</label>
+        </div>
+            <button id="buttonReg" class="green" type="submit">Регистрация</button>
+        </form>
+        <button onclick="location.href='../index.html'">Назад</button>
+    </div>
+    <script src="../scripts/reg.js" defer></script>
+</body>
+</html>
